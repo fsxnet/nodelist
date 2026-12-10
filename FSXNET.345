@@ -1,4 +1,4 @@
-;A fsxNet Nodelist for Friday, November 27, 2026 -- Day number 331 : 38325
+;A fsxNet Nodelist for Friday, December 11, 2026 -- Day number 345 : 24592
 ;A
 ;A fsxNet (fsxnet.nz) | All Rights Reserved | Copyright 2015-2026
 ;A
@@ -291,7 +291,7 @@ Pvt,102,Types_of_Squash_BBS,Thueringen_DEU,Oliver_Thuns,-Unpublished-,300
 ,126,TheForze,Amsterdam_NLD_NLD,Robbert_Langezaal,-Unpublished-,300,INA:bbs.opicron.eu,IBN
 ,127,Imzadi_Box,Karlsruhe_DEU,Anna_Christina_Nass,-Unpublished-,300,CM,INA:box.imzadi.de,IBN
 ,135,Lunatics_Unleashed_BBS,Buffalo_NY_USA,Ross_Branham,-Unpublished-,300,CM,INA:lunaticsunleashed.ddns.net,IBN
-,137,Wicked_Garden_BBS,Melbourne_Victoria_Australia_AUS,Hung_Tran,-Unpublished-,300,CM,INA:wgonline.pw,IBN
+,137,Wicked_Garden_BBS,Melbourne_Victoria_Australia_AUS,Hung_Tran,-Unpublished-,300,INA:wgonline.pw,IBN
 ,156,The_Digital_Abyss,Tampa_USA,Karl_Schleelein,-Unpublished-,300,INA:bbs.deepdive.net,IBN
 ,158,BodaX_BBS,Sweden_SWE,Tobias_Rosenqvist,-Unpublished-,300,CM,INA:bbs.beardy.se,IBN
 ,165,The_Underground_BBS,Carmel_USA,Doug_Cooper,-Unpublished-,300,CM,INA:theunderground.us,IBN
@@ -300,10 +300,10 @@ Pvt,102,Types_of_Squash_BBS,Thueringen_DEU,Oliver_Thuns,-Unpublished-,300
 ,171,STar_Fleet_HQ,Cuyahoga_Falls_USA,Andrew_Klenotic,-Unpublished-,300,INA:bbs.sfhqbbs.org,IBN
 ,172,d0p3,Melbourne_Vic_AUS,Nicholas_Brennan,-Unpublished-,300,INA:d0p3.intersrv.net,IBN
 ,174,Made_to_Raid_BBS,Griswold_CT_USA,Chris_Manigan,-Unpublished-,300,CM,INA:bbs.madetoraid.com,IBN
-,176,FlipperZero_BBS,Livorno_ITA,Guido_Giorgi,-Unpublished-,300,CM,INA:bbs.gglab.cloud,IBN
+,176,Sea_Link,Livorno_ITA,Guido_Giorgi,-Unpublished-,300,CM,INA:bbs.gglab.cloud,IBN
 Pvt,182,Starship_Junkyard,Brisbane_AUS,Sheridan_Tighe,-Unpublished-,300
 ,184,Port_of_Call_BBS,Pt_Charlotte_Fl_USA,Dave_Weissinger,-Unpublished-,300,INA:bbs.pctechdr.com,IBN
-,185,Megadodo,Sydney_NSW_AUS,Matt_Ianson,-Unpublished-,300,CM,INA:megadodo.online,IBN
+,185,Megadodo,Sydney_NSW_AUS,Matt_Ianson,-Unpublished-,300,INA:megadodo.online,IBN
 ,189,A-Net_Online_BBS,Woodstock_GA_USA,Jerry_Reed,-Unpublished-,300,CM,INA:a-net-online.lol,IBN
 ,191,The_Ruins,Carmel_USA,Doug_Cooper,-Unpublished-,300,INA:www.theunderground.us,IBN
 ,193,NE_BBS,Long_Island_USA,Erik_Eriksen,-Unpublished-,300,CM,INA:nebbs.servehttp.com,IBN
@@ -315,12 +315,12 @@ Pvt,182,Starship_Junkyard,Brisbane_AUS,Sheridan_Tighe,-Unpublished-,300
 ,204,The_Crypts_of_Eternity,Conn._USA,Joe_Selick,-Unpublished-,300,CM,INA:bbs.eow.lol,IBN
 ,205,ZenBBS,Mena_AR_USA,John_James,-Unpublished-,300,CM,INA:zen.kawasu.wtf,IBN
 ,206,Silent_Node_BBS,Prince_George_BC_CAN,John_Gerwing,-Unpublished-,300,CM,INA:silentnode.ddns.net,IBN
-,208,US_99_BBS,Visalia_CA_USA,Ray_Quinn,1-559-429-8280,300,INA:bbs.us99.us,IBN
+,208,US_99_BBS,Visalia_CA_USA,Ray_Quinn,1-559-429-8280,300,CM,INA:us99.us,IBN
 ,210,Northern_Realms/TG,Binbrook_Ontario_CAN,Jay_Harris,-Unpublished-,300,INA:tg.nrbbs.net,IBN
 ,211,Kalgoorlie_Retro_BBS,Kalgoorie_WA_AUS,Michael_Slater,-Unpublished-,300,CM,INA:bbs.theiguru.au,IBN
 ,212,Mcore_BBS,Jerusalem_ISR,Evgeny_Shaverin,-Unpublished-,300,CM,INA:mcore.mooo.com,IBN
-,216,Digital_Warfare,Edgemoor_USA,John_Porter,-Unpublished-,300,CM,INA:bbs.digital-warfare.net,IBN
-,217,No_Carrier_BBS,Peterborough_ON_CAN,Scott_Tompkins,-Unpublished-,300,CM,INA:bbs.dn42,IBN
+,216,Digital_Warfare,Edgemoor_USA,John_Porter,-Unpublished-,300,INA:bbs.digital-warfare.net,IBN
+,217,No_Carrier_BBS,Peterborough_ON_CAN,Scott_Tompkins,-Unpublished-,300,INA:bbs.dn42,IBN
 Pvt,219,Citrick_BBS,S/C_Tenerife_ESP,Tanausu_Martin_Gonzalez,-Unpublished-,300
 ,220,Gods69_BBS,GAN_FRA,Carlos_Serra,-Unpublished-,300,INA:bbs.gods69.com,IBN
 ,222,Angstridden_BBS,Portland_OR_US_USA,Steve_Layton,-Unpublished-,300,INA:angstridden.net,IBN
@@ -328,7 +328,7 @@ Pvt,219,Citrick_BBS,S/C_Tenerife_ESP,Tanausu_Martin_Gonzalez,-Unpublished-,300
 ,226,Silfen_Path_BBS,Columbus_Ohio_USA,Petar_Smilajkov,-Unpublished-,300,CM,INA:bbs.silfenpath.com,IBN
 ,227,Entropy,Christchurch_NZL,John_Morrison,-Unpublished-,300,INA:entropybbs.zapto.org,IBN
 ,228,Jegornet,Belgrade_SRB,Yegor_Gluhov,-Unpublished-,300,CM,INA:ftn.jegor.net,IBN
-,229,Federation_Apocalypse,Sacramento_CA_USA_USA,Harrison_Gibson,-Unpublished-,300,INA:fedapoc.tel,IBN
+Hold,229,Federation_Apocalypse,Sacramento_CA_USA_USA,Harrison_Gibson,-Unpublished-,300,INA:fedapoc.tel,IBN
 ,230,Frontier_BBS,Redhill_GBR,Dave_Parker,-Unpublished-,300,INA:frontierbbs.co.uk,IBN
 ,232,Bayou_Blog_BBS,Escatawpa_MS_USA,John_Richards,-Unpublished-,300,INA:bamboo.ddns.net,IBN
 ,233,Yak_Station,British_Columbia_CAN,Adam_Clark,-Unpublished-,300,CM,INA:bbs.mycrowd.ca,IBN
@@ -358,12 +358,17 @@ Pvt,258,Tentacle_BBS,Chicago_IL_USA,Gabriel_Conte,-Unpublished-,300
 ,260,A-Net_Online_ANetBBS,Woodstock_GA_USA,Jerry_Reed,-Unpublished-,300,INA:bbs.a-net.fyi,IBN
 ,261,The_DaRkZoNe_BBS,Luxembourg_LUX,Sascha_Busser,-Unpublished-,300,INA:binkp.darkzone.ipv64.net,IBN
 ,262,Herbies_BBS_III,Weil_am_Rhein_DEU,Thorsten_Herb,-Unpublished-,300,CM,INA:herbies-bbs.ddns.net,IBN
-Down,263,HLS_BBS,Budapest_HUN,Daniel_Szabo,-Unpublished-,300,INA:bbs.tokacpt.pro
 ,264,dookin_ferret_den,Oak_Hill_WV_USA,Wesley_Williams,-Unpublished-,300,INA:mystic.dookinferret.us
 ,265,Stellar_Darkness,Toronto_Canada_CAN,Mike_Da_Costa,-Unpublished-,300,INA:stellardarkness.com,IBN
 ,266,The_Chippy,Hull_GBR,Steve_Bowman,-Unpublished-,300,INA:bbs.thechippy.org,IBN
 ,267,The_Warehouse,Wethersfield_CT_USA,Nate_Mcmullin,-Unpublished-,300,INA:bbs.cove.cards
 ,268,PiEWPiEW_BBS,Gothenburg_SWE,Kristofer_Bratt,-Unpublished-,300,INA:bbs.piewpiew.se
+Pvt,269,COMPUTE!'s_Crossroads,Austin_TX_USA,James_Nagle,-Unpublished-,300
+,270,The_Gloaming,Edinburgh_GBR,Ben_Longden,-Unpublished-,300,CM,INA:gloaming.dynv6.net,IBN
+,271,Drag/Net_BBS,Northfield_NH_USA,John_Mehrtens,-Unpublished-,300,INA:https://bbs.dragnetbbs.com,IBN
+,272,K1cty's_Shack,Groton_CT_USA,Joshua_Burke,-Unpublished-,300,INA:k1cty.hopto.org,IBN
+,273,Particles!_BBS,Bella_Vista_AR_USA,Brian_Green,4795538122,300,INA:particlesbbs.dyndns.org
+,274,silo76_BBS,Brooksville_FL_USA,Paul_Ramos,-Unpublished-,300,INA:www.silo76.net
 Pvt,999,-New_Node_Applicant-,AnyTown_AnyCountry,-New_Sysop-,-Unpublished-,300
 ;
 Host,4,fsxNet_(NET_4),Dunedin_NZL,Paul_Hayton,-Unpublished-,300,CM,MO,INA:net4.fsxnet.nz,IBN:24560
