@@ -20,7 +20,7 @@ FSXNET.nnn files are uncompressed and use a convention where nnn is a three digi
 the day-of-year of the Friday publication date, with zeros filling positions to the left if necessary.
 
 Looking for a bulletin board system or wondering what happened to one you used to visit?
-nodelist.fsxnet.nz offers a directory of systems on fsxNet. You can look up a system, find its
+www.nodelist.fsxnet.nz offers a directory of systems on fsxNet. You can look up a system, find its
 connection details and see how its listing has changed over time.
 
 For more info on fsxNet visit fsxnet.nz
