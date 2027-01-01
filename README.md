@@ -19,5 +19,9 @@ FSXNET.?nn files are compressed using Zip with ?? equal to the last two digits o
 FSXNET.nnn files are uncompressed and use a convention where nnn is a three digit number representing 
 the day-of-year of the Friday publication date, with zeros filling positions to the left if necessary.
 
+Looking for a bulletin board system or wondering what happened to one you used to visit?
+nodelist.fsxnet.nz offers a directory of systems on fsxNet. You can look up a system, find its
+connection details and see how its listing has changed over time.
+
 For more info on fsxNet visit fsxnet.nz
 
