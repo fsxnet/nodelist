@@ -23,5 +23,5 @@ Looking for a bulletin board system or wondering what happened to one you used t
 www.nodelist.fsxnet.nz offers a directory of systems on fsxNet. You can look up a system, find its
 connection details and see how its listing has changed over time.
 
-For more info on fsxNet visit fsxnet.nz
+For more info on fsxNet visit https://fsxnet.nz
 
